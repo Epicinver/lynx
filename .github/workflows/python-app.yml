@@ -112,7 +112,4 @@ jobs:
           prerelease: true
           make_latest: false
 
-      - name: Delete builds
-        shell: cmd
-        run: ./deletebuilds.bat
 
